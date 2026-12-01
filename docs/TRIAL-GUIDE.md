@@ -1,18 +1,14 @@
-# Your first RFP-EgyptWay review
+# RFP-EgyptWay preview guide
 
 [Return to the product overview](../README.md)
 
 ## Before you start
 
-The external pilot is available by appointment for a small number of guided sessions. Express interest by emailing **mohamedramadan1313@gmail.com** with your role, preferred language, relevant review scope, and the step that consumes the most time. Access details are sent only after a separate workspace and operating window are confirmed. Do not bypass a browser warning.
+Watch the [48-second walkthrough](../preview/README.md) with the fictional sample tender and offers. The downloadable application is pending release review. The sections below describe the workflow shown in the installed test build.
 
-No server administration is required of a trial reviewer. You will receive an assigned account, a link, an operating window, and an explanation of the trial limits. Do not share your account with another organization. Start with a public, historical, or synthetic tender and proposal that you are permitted to upload.
+## 1. Open the evaluation workspace
 
-The prototype supports Arabic review workflows and English document examples. Some interface labels remain Arabic even when English is selected. We are improving this during the pilot. Screenshots in this guide are real application screens using synthetic data.
-
-## 1. Sign in
-
-Open your assigned link during its operating window. Enter the username and password supplied privately. Never put credentials in a GitHub issue or feedback email. If the site shows that evaluation is unavailable, wait for the announced window or contact support; repeatedly submitting the form will not start the server.
+In the test build, a reviewer signs in and opens the evaluation workspace. The recording starts with the synthetic tender already selected.
 
 ## 2. Prepare the tender and supplier submissions
 

@@ -6,13 +6,15 @@ RFP-EgyptWay is a pilot application for evaluating technical and financial propo
 
 This public repository is a product showcase and documentation hub. It does not contain the proprietary application source, customer documents, credentials, or installation packages.
 
-[Trial guide](docs/TRIAL-GUIDE.md) · [Feedback guide](docs/FEEDBACK.md) · [العربية](docs/README-AR.md)
+[Preview guide](docs/TRIAL-GUIDE.md) · [Feedback guide](docs/FEEDBACK.md) · [العربية](docs/README-AR.md)
 
-## Pilot availability
+## Public preview
 
-The external pilot is available **by appointment for a small number of guided sessions**. It is not an always-on public service. After a participant is confirmed, a separate workspace and operating window are prepared before access is issued.
+[Watch the 48-second walkthrough](https://raw.githubusercontent.com/mohamedramadan1313-MT/RFP-EgyptWay/main/preview/RFP-EgyptWay-walkthrough.mp4) · [Open the synthetic tender and two offers](preview/README.md)
 
-To request a 30-minute guided session, email **mohamedramadan1313@gmail.com** with the subject **RFP-EgyptWay — Pilot request**. Include your role, preferred language, whether technical, financial or combined review is relevant, and the review step that consumes the most time. Please do not attach confidential proposals or credentials.
+The recording shows an installed Linux test build reviewing fictional supplier offers, opening cited evidence, recording a reviewer decision, and exporting a report. The public materials are available now. The downloadable application and public trial access are pending release review.
+
+To hear when the downloadable trial is available, email **mohamedramadan1313@gmail.com** with the subject **RFP-EgyptWay — Trial interest**. Tell us which review step takes the most time. Please leave confidential bids and credentials out of your message.
 
 ## What the application supports
 
@@ -28,9 +30,9 @@ RFP-EgyptWay evaluates documents supplied for a review. It is not a tender-listi
 
 ## A typical review
 
-1. Request a trial and receive your assigned account and operating window.
-2. Sign in using the trial link supplied to you. Do not bypass browser security warnings.
-3. Create a tender and add its requirements and supplier submissions.
+1. Open the preview video and sample documents.
+2. Follow the example from requirements to evidence and report.
+3. In the application, a reviewer creates a tender and adds its requirements and supplier submissions.
 4. Upload documents you are permitted to use. Start with public, historical, or synthetic examples.
 5. Verify the extracted text and requirements before evaluating.
 6. Choose the document scope, suppliers, requirements, and available engine.
@@ -51,7 +53,7 @@ Tell us whether the evidence was relevant, whether the explanation supported the
 - Model answers can be wrong even when a quotation is genuine. Human review remains necessary.
 - CPU-only inference may take several minutes per requirement.
 - Synthetic acceptance tests demonstrate tested workflows; they do not establish general accuracy or production readiness.
-- Trial processing is started for confirmed appointments rather than available continuously.
+- The preview build was tested on Ubuntu under WSL2. The local model covered one of five requirements in the illustrated sample.
 
 If the project is relevant to your work, a star helps people discover it. Practical feedback and completed trials are the more useful measures of product value.
 
@@ -69,7 +71,7 @@ The screenshots below show a synthetic acceptance example, not customer document
 
 ### Product illustration
 
-The illustration below is promotional artwork, not a screenshot. Guided pilot sessions are arranged individually; access is issued only after a separate workspace and appointment are confirmed.
+The illustration below is promotional artwork, not a screenshot. The walkthrough above shows the tested local workflow.
 
 <img src="images/product-visual.png" alt="RFP-EgyptWay: clearer decisions with evidence and human review" width="600">
 
