@@ -1,10 +1,20 @@
 # RFP-EgyptWay
 
+## Download the free Linux trial | تحميل النسخة التجريبية
+
+**[Download the Linux installer (.tar.gz, 130 MB)](https://github.com/mohamedramadan1313-MT/RFP-EgyptWay/releases/download/v0.1.0-trial.9/rfp-egyptway-trial-0.1.0-trial.9-linux-x64.tar.gz)**
+
+**[دليل التثبيت والتفعيل بالعربي](https://github.com/mohamedramadan1313-MT/RFP-EgyptWay/releases/download/v0.1.0-trial.9/INSTALL-ACTIVATE-AR.md)** · **[Installation and activation guide (English)](https://github.com/mohamedramadan1313-MT/RFP-EgyptWay/releases/download/v0.1.0-trial.9/INSTALL-ACTIVATE-EN.md)**
+
+[SHA-256 checksum](https://github.com/mohamedramadan1313-MT/RFP-EgyptWay/releases/download/v0.1.0-trial.9/rfp-egyptway-trial-0.1.0-trial.9-linux-x64.tar.gz.sha256) · [Release notes and all files](https://github.com/mohamedramadan1313-MT/RFP-EgyptWay/releases/tag/v0.1.0-trial.9)
+
+The trial is a Linux x86-64 pre-release. The guide covers the initial local model download and how to request free activation by email.
+
 **Review supplier proposals. Trace the evidence. Keep the decision with your team.**
 
 RFP-EgyptWay is a pilot application for evaluating technical and financial proposals against tender requirements. It helps reviewers organize the review, inspect supporting evidence, record their decisions, and produce versioned reports.
 
-This public repository is a product showcase and documentation hub. It does not contain the proprietary application source, customer documents, credentials, or installation packages.
+This public repository is a product showcase and documentation hub. The compiled installer is available as a release asset. Proprietary source code, customer documents and credentials stay private.
 
 [Preview guide](docs/TRIAL-GUIDE.md) · [Feedback guide](docs/FEEDBACK.md) · [العربية](docs/README-AR.md)
 
@@ -12,9 +22,9 @@ This public repository is a product showcase and documentation hub. It does not 
 
 [Watch the 48-second walkthrough](https://raw.githubusercontent.com/mohamedramadan1313-MT/RFP-EgyptWay/main/preview/RFP-EgyptWay-walkthrough.mp4) · [Open the synthetic tender and two offers](preview/README.md)
 
-The recording shows an installed Linux test build reviewing fictional supplier offers, opening cited evidence, recording a reviewer decision, and exporting a report. The public materials are available now. The downloadable application and public trial access are pending release review.
+The recording shows an installed Linux test build reviewing fictional supplier offers, opening cited evidence, recording a reviewer decision, and exporting a report. Download the trial above to try the workflow locally with the bundled sample.
 
-To hear when the downloadable trial is available, email **mohamedramadan1313@gmail.com** with the subject **RFP-EgyptWay — Trial interest**. Tell us which review step takes the most time. Please leave confidential bids and credentials out of your message.
+For activation, follow the installation guide above. Send feedback to **mohamedramadan1313@gmail.com** and tell us which review step takes the most time.
 
 ## What the application supports
 
