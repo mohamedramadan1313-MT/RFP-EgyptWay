@@ -4,7 +4,7 @@
 
 ## Before you start
 
-Watch the [48-second walkthrough](../preview/README.md) with the fictional sample tender and offers. The downloadable application is pending release review. The sections below describe the workflow shown in the installed test build.
+Watch the [48-second walkthrough](../preview/README.md) with the fictional sample tender and offers. The free Linux trial is available. Open the [download and installation links](../README.md) to get started. The sections below describe the workflow shown in the installed test build.
 
 ## 1. Open the evaluation workspace
 
